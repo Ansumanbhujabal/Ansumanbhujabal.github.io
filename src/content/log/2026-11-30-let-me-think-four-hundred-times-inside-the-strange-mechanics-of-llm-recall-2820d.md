@@ -11,9 +11,9 @@ contentType: "article"
 tags: []
 generation: "fallback"
 indexable: false
-retryCount: 2
-lastRetryAt: "2026-12-02T04:21:13.398Z"
-modifiedAt: "2026-12-02T04:21:13.398Z"
+retryCount: 3
+lastRetryAt: "2026-12-03T08:58:10.831Z"
+modifiedAt: "2026-12-03T08:58:10.831Z"
 ---
 
 Metadata was unavailable for this source when it was logged. Follow the original link to read it directly.
